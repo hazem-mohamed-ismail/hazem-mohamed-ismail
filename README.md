@@ -22,6 +22,14 @@
   <img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
+<h3>🌱 Recently Learned (building with them now)</h3>
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img alt="Sass" src="https://img.shields.io/badge/-Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
+</p>
+
 <h3>📚 Also familiar with</h3>
 <p>
   <img alt="C++" src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
@@ -62,9 +70,9 @@
 
 <h3>🎯 Currently Learning &amp; Building</h3>
 <ul>
+  <li>Building a project with Next.js, TypeScript, Tailwind CSS and Sass</li>
   <li>Learning Node.js &amp; Express (NodeJS - The Complete Guide)</li>
   <li>Going deeper into React architecture: Context API, <code>useReducer</code>, custom hooks, clean component organization</li>
-  <li>Next step after that: Next.js</li>
 </ul>
 
 <h3>🌍 Open to Work</h3>
